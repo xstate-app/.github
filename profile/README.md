@@ -19,4 +19,11 @@ xstate gives you email on a domain you own, plus a calendar, file storage and co
 - **Transactional email**: send receipts, alerts and other one-to-one email from your own server with `POST /v1/emails`. ([docs](https://xstate.com/docs/transactional-email))
 - **Calendar, files and contacts**: in the same account as your mail.
 
+## Open source
+
+- **[mcp-server](https://github.com/xstate-app/mcp-server)**: the official xstate MCP server. Run it with
+  `npx -y @xstate-app/mcp` and a personal token to give Claude Code, Cursor, VS Code, Codex or your own agents
+  tools for mail, calendar, files and contacts. Also on [npm](https://www.npmjs.com/package/@xstate-app/mcp) and
+  [Glama](https://glama.ai/mcp/servers/xstate-app/mcp-server).
+
 Read how we protect accounts, mail and files on the [security page](https://xstate.com/docs/security).
